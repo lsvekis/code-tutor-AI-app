@@ -1,0 +1,141 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.app {
+  background: #020617;
+  border-radius: 1rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  max-width: 960px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.app-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+  background: radial-gradient(circle at top, #1d4ed8 0, #020617 50%);
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.app-header p {
+  font-size: 0.9rem;
+  color: #cbd5f5;
+}
+
+.chat-container {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  overflow-y: auto;
+}
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.message {
+  max-width: 80%;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.75rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  margin-left: auto;
+  background: #1d4ed8;
+  color: #e5e7eb;
+  border-bottom-right-radius: 0.25rem;
+}
+
+.message.bot {
+  margin-right: auto;
+  background: #020617;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  border-bottom-left-radius: 0.25rem;
+}
+
+.message .label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+  margin-bottom: 0.25rem;
+}
+
+.chat-form {
+  display: flex;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.3);
+  background: #020617;
+}
+
+.chat-form textarea {
+  flex: 1;
+  resize: none;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  padding: 0.6rem 0.75rem;
+  font-size: 0.95rem;
+  outline: none;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+.chat-form textarea::placeholder {
+  color: #6b7280;
+}
+
+.chat-form button {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0 1.25rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  background: #22c55e;
+  color: #022c22;
+  cursor: pointer;
+  transition: transform 0.05s ease, box-shadow 0.1s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+.chat-form button:hover {
+  background: #16a34a;
+  box-shadow: 0 0 20px rgba(34, 197, 94, 0.5);
+}
+
+.chat-form button:active {
+  transform: scale(0.97);
+  box-shadow: none;
+}
+
+.message.typing {
+  font-style: italic;
+  opacity: 0.8;
+}

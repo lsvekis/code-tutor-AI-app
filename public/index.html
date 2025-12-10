@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gemini Coding Tutor Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Gemini Coding Tutor</h1>
+      <p>Ask questions about JavaScript, frontend, and coding concepts.</p>
+    </header>
+
+    <main class="chat-container">
+      <div id="messages" class="messages"></div>
+    </main>
+
+    <form id="chat-form" class="chat-form">
+      <textarea
+        id="message-input"
+        placeholder="Ask me anything about JavaScript, HTML, CSS, or APIs..."
+        rows="2"
+      ></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
